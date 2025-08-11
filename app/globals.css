@@ -24,3 +24,94 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+h1{
+  font-size: 30px;
+  font-weight: 400px;
+  margin-bottom: 20px;
+}
+.button{
+  background-color: blue;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+.button-clickme{
+  background-color: green;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  padding: 10px;
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.button-leaderboard {
+  background-color: orange;
+  border-radius: 5px;
+  padding: 10px;
+  width: 15%;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+.t-head{
+  background-color: blue;
+  color: #fff;
+  padding: 10px;
+}
+
+.table{
+margin: 0 auto;
+border-collapse: collapse;
+width: 60%;
+background-color: #f9f9f9;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+border-radius: 8px;
+overflow: hidden;
+}
+
+.heading{
+padding: 12px;
+text-align: left;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 25px;
+
+}
+.text-field{
+  border: 1px solid blue;
+  border-radius: 4px;
+}
+.button-section{
+    display: flex;
+    margin: 0 auto;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.main{
+  text-align: center;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 70px;
+}
+
+.link {
+  display: block;
+  margin-bottom: 20px;
+}
+.tbody{
+  color: black;
+  text-align: left;
+}
+.tr {
+  border-bottom: 1px solid grey;
+}
+.td {
+  padding: 10px;
+}
